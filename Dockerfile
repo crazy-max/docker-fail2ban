@@ -3,7 +3,7 @@
 # renovate: datasource=github-tags depName=fail2ban/fail2ban
 ARG FAIL2BAN_VERSION=1.1.1
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=debian versioning=debian
 ARG DEBIAN_VERSION=trixie-slim
 
