@@ -12,10 +12,8 @@ ARG FAIL2BAN_VERSION
 ADD "https://github.com/fail2ban/fail2ban.git#${FAIL2BAN_VERSION}" .
 
 FROM debian:${DEBIAN_VERSION} AS debian
-ARG DEBIAN_FRONTEND=noninteractive
 RUN --mount=from=src,target=/tmp/fail2ban,rw \
-  apt-get update \
-  && apt-get install -y --no-install-recommends \
+  apt-get update && apt-get install -y --no-install-recommends \
     bash \
     ca-certificates \
     curl \
